@@ -1,23 +1,27 @@
-<div align="center">
-  <strong>
-    <font color="#817f78">⑅̣̣̣ᣟ𓐇݁　♪　"　Nuclear warheads ready to strike,　　　　◟𓈒ּུ 𓈒 ◞𓂃༷ ིྀ ̣̣﹒✙ᣟᣟ　　　　This world is so fucked, let's end it tonight.　"　︵‿ℐ ｡ </font>
-  </strong>
-  <br />
-<img width="1000" height="500" alt="1" src="https://github.com/user-attachments/assets/4b83017b-d98d-4577-9871-162293510a13" />
-    <font color="#817f78">.　　𓈒　 ֺ۪　　 ͜𓏼࿔　　[!]　　art credits:　@tonnnnniee　on　tiktok</font>
-</div>
-<br>
-<div align="center">
-  <h1>
-    <font color="#575049">𓏽ֺּׅᣟᣟ　Welcome!　ᣟᣟ꒱　.　</font>
-    <img width="160" src="https://komarev.com/ghpvc/?username=whocl1ppedmywings&label=wandering+souls&style=plastic&color=65625a" valign="middle">
-  </h1>
-  <p>
-    My name is Nikolai, <i>or Nick for short</i>. You can read more about me on <a href="https://exxiled.carrd.co/">my carrd</a> page if you're interested.
-  </p>
-  <p>
-    <b>C+H</b> freely! I'm open to conversations, but please excuse me if I'm a bit awkward to talk to. I'm <b>mostly tabbed out</b>, so please whisper to me so I notice the notification. I love to sit around and compliment people's beautiful skins !!
-  </p>
-    <p>
-    I'm part of many fandoms, but hyperfixated on <b><i>Supernatural</i></b> and <b><i>The Boys</i></b> right now. I wear a Castiel skin most of the time, though you can also see me as Gabriel, Dean, Soldier Boy, or Homelander.
-  </p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/47e4d747-f94d-4289-b655-20f8e754a57c" style="background: transparent !important;" width="750" alt="Transparent Image">
+  <br>
+  <img src="https://github.com/user-attachments/assets/6ecc0049-da4b-48c4-af3b-e1ea5445b660" style="background: transparent !important;" width="650" alt="Transparent Image">
+  <br>
+  $\color{#bcbab7}{\text{Nikolai}}$ &emsp; $\color{#6a6661}{\text{or Nick ̫ ̫ }}$ &emsp;  $\color{#bcbab7}{\text{he}}$ $\color{#6a6661}{\text{ ̣̣/ it}}$ &emsp; $\color{#bcbab7}{\text{18}}$ $\color{#6a6661}{\text{years old}}$ &emsp; $\color{#6a6661}{\text{rus/eng}}$ &emsp;𓉸&emsp; $\color{#bcbab7}{\text{Castiel kin}}$
+  <br>
+  $\color{#6a6661}{\text{see my}}$ <a href="https://ctdz.carrd.co">carrd</a> $\color{#6a6661}{\text{for more information before adding me.}}$
+  <br>
+  $\color{#6a6661}{\text{ 𓈒ֺ̣̣̣֦ }}$
+  <br>
+  $\color{#bcbab7}{\text{-17 iwEc}}$ &emsp; $\color{#6a6661}{\text{..}}$ &emsp; $\color{#bcbab7}{\text{whisper to interact, I'm mostly tabbed out / afk}}$ &emsp; $\color{#6a6661}{\text{..}}$ &emsp; $\color{#bcbab7}{\text{c+h freely}}$
+  <br>
+  $\color{#6a6661}{\text{ ˳۟۟۟͡}}$
+  <br>
+  $\color{#6a6661}{\text{my main fandoms are}}$ $\color{#bcbab7}{\text{Supernatural}}$ $\color{#6a6661}{\text{and}}$ $\color{#bcbab7}{\text{The Boys.}}$ $\color{#6a6661}{\text{I mostly walk around as Castiel, but you might also spot me wearing my Gabriel, Dean, Soldier boy or Homelander skins.}}$
+  <br>
+  <img src="https://github.com/user-attachments/assets/70c0aff0-d446-4ec0-ad24-a5060e700698" style="background: transparent !important;" width="650" alt="Transparent Image">
+  <br>
+  $\color{#5b5550}{\text{art}}$ &emsp; $\color{#4a4a4a}{\text{credits:}}$ &emsp; $\color{#bcbab7}{\text{@frijolebean}}$ &emsp; $\color{#4a4a4a}{\text{on}}$ &emsp; $\color{#5b5550}{\text{tumblr.}}$
+  <br>
+  $\color{#5b5550}{\text{profile is better viewed on pc}}$
+  <br>
+  $\color{#5b5550}{\text{-----------------------}}$
+  <br>
+  <img width="120" src="https://komarev.com/ghpvc/?username=whocl1ppedmywings&label=wandering+souls&style=plastic&color=2e2d36" valign="middle">
+</p>
