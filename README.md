@@ -3,7 +3,7 @@
   <br>
   <img src="https://github.com/user-attachments/assets/6ecc0049-da4b-48c4-af3b-e1ea5445b660" style="background: transparent !important;" width="650" alt="Transparent Image">
   <br>
-  $\color{#bcbab7}{\text{Nikolai}}$ &emsp; $\color{#6a6661}{\text{or Nick ̫ ̫ }}$ &emsp;  $\color{#bcbab7}{\text{he}}$ $\color{#6a6661}{\text{ ̣̣/ it}}$ &emsp; $\color{#bcbab7}{\text{18}}$ $\color{#6a6661}{\text{years old}}$ &emsp; $\color{#6a6661}{\text{rus/eng}}$ &emsp;𓉸&emsp; $\color{#bcbab7}{\text{Castiel kin}}$
+  $\color{#bcbab7}{\text{Nikolai}}$ &emsp; $\color{#6a6661}{\text{or Nick ̫ ̫ }}$ &emsp;  $\color{#bcbab7}{\text{he}}$ $\color{#6a6661}{\text{ ̣̣/ it}}$ &emsp; $\color{#bcbab7}{\text{19}}$ $\color{#6a6661}{\text{years old}}$ &emsp; $\color{#6a6661}{\text{rus/eng}}$ &emsp;𓉸&emsp; $\color{#bcbab7}{\text{Castiel kin}}$
   <br>
   $\color{#6a6661}{\text{see my}}$ <a href="https://ctdz.carrd.co">carrd</a> $\color{#6a6661}{\text{for more information before adding me.}}$
   <br>
